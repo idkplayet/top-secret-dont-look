@@ -1,6 +1,0 @@
-def sensitive_information(info, gmail, password, username):
-    info = list(input(Type your info to save, seperate with comma, Gmail first, Password second, Username third.))
-    gmail = info[0]
-    password = info[1]
-    username = info[2]
-# TODO: add rng system, inventory, and the shop
